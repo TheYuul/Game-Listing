@@ -7,7 +7,7 @@ function Header() {
         <div className='flex item-center p-6'>
             <h2 className='font-bold text-[23px]'>GameRecommender</h2>
             <div className='flex bg-slate-200 p-2 w-full
-        mx-5 rounded-full items-center'>
+            mx-5 rounded-full items-center'>
                 <HiOutlineSearch />
                 <input 
                 type='text' 
